@@ -1,0 +1,5 @@
+# Hosts de exemplo. Troca pelos da tua rede se quiser.
+# Uma por linha. Linha com # é comentário.
+8.8.8.8
+1.1.1.1
+google.com
